@@ -1,0 +1,27 @@
+{
+  "name": "Jemal Quran — Holy Quran",
+  "short_name": "Jemal Quran",
+  "description": "Jemal Quran with enhanced Hifz recitation tracking, multi Arabic speech locale options, progress and error feedback.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f3ea",
+  "theme_color": "#2d4a9a",
+  "lang": "en",
+  "dir": "auto",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

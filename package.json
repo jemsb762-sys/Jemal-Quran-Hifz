@@ -1,0 +1,16 @@
+{
+  "name": "jemal-quran-nabr-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jemal Quran PWA with secure Nabr AI live recitation proxy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
